@@ -1,0 +1,30 @@
+name: سؤال
+description: تحتاج إلى مساعدة في استخدام إحدى وظائف البوت.
+title: "[سؤال] "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        قبل طرح السؤال، راجع README لمعرفة طريقة التثبيت والربط واستخدام الأوامر.
+        إذا أرسلت صوراً للشاشة، أخفِ أرقام الهواتف.
+
+  - type: dropdown
+    id: donde
+    attributes:
+      label: أين تشغّل البوت؟
+      options:
+        - Termux (Android)
+        - Windows
+        - لم أثبّته بعد
+        - أخرى
+    validations:
+      required: true
+
+  - type: textarea
+    id: pregunta
+    attributes:
+      label: ما الذي تريد معرفته؟
+      placeholder: كيف أجعل البوت يعمل في مجموعة واحدة فقط؟
+    validations:
+      required: true

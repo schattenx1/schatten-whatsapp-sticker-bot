@@ -1,0 +1,25 @@
+node_modules/
+baileys_auth_info/
+config/owners.json
+qr.txt
+logs/
+tmp/
+*.log
+*.zip
+*.mp4
+bin/
+config/settings.json
+config/soundStickers.json
+config/update.json
+
+# بيانات اعتماد وأسرار محلية
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets/
+*.session

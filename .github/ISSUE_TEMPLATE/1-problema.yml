@@ -1,0 +1,62 @@
+name: مشكلة في البوت
+description: البوت لا يعمل أو لا يستجيب أو يعرض خطأ.
+title: "[مشكلة] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        كلما أضفت تفاصيل أكثر، أصبح تشخيص المشكلة وإصلاحها أسرع.
+        لا ترسل أي ملف من مجلد `baileys_auth_info`؛ فهو يحتوي على جلسة WhatsApp الخاصة بك.
+        قبل إرسال صور الشاشة أو النصوص، أخفِ أرقام الهواتف.
+
+  - type: dropdown
+    id: donde
+    attributes:
+      label: أين تشغّل البوت؟
+      options:
+        - Termux (Android)
+        - Windows
+        - أخرى
+    validations:
+      required: true
+
+  - type: dropdown
+    id: actualizado
+    attributes:
+      label: هل حدّثت البوت قبل ظهور المشكلة؟
+      description: عند تشغيل البوت (`cd ~/botstickers && bash start.sh` في Termux أو `iniciar.bat` في Windows) سيطلب منك تأكيد التحديث.
+      options:
+        - نعم، البوت محدّث
+        - لا
+        - لا أعرف
+    validations:
+      required: true
+
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: ما المشكلة؟
+      options:
+        - لا أستطيع ربط البوت (رمز الربط أو QR)
+        - البوت لا يستجيب للأوامر
+        - الملصق لا يُنشأ أو يظهر بشكل غير صحيح
+        - البوت يتوقف أو ينقطع اتصاله
+        - مشكلة أخرى
+    validations:
+      required: true
+
+  - type: textarea
+    id: que-paso
+    attributes:
+      label: اشرح ما الذي حدث
+      description: اذكر الأمر الذي أرسلته (مثل `#s`)، وهل كان في مجموعة أم محادثة خاصة، وما النتيجة التي توقعتها.
+    validations:
+      required: true
+
+  - type: textarea
+    id: consola
+    attributes:
+      label: الرسالة التي تظهر في Termux أو نافذة البوت
+      description: أرسل النص أو صورة للشاشة بعد إخفاء أرقام الهواتف. أكثر ما يفيد هو الرسالة التي تظهر مباشرة بعد إرسال الأمر.
+      placeholder: "[10:32:15] info: في \"مجموعتي\": #s ← جارٍ إنشاء ملصق فيديو"

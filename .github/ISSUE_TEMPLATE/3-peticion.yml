@@ -1,0 +1,19 @@
+name: اقتراح
+description: تريد إضافة أمر جديد أو تعديل إحدى وظائف البوت.
+title: "[اقتراح] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: que-quieres
+    attributes:
+      label: ما الوظيفة التي تريد إضافتها؟
+      placeholder: أمر لإنشاء ملصقات مع إزالة الخلفية.
+    validations:
+      required: true
+
+  - type: textarea
+    id: para-que
+    attributes:
+      label: ما الغرض من استخدام هذه الوظيفة؟
+      description: اختياري. يساعدنا على فهم احتياجك.
+      placeholder: ننشئ في مجموعتي ملصقات كثيرة من الصور، لكن الخلفية لا تبدو جيدة.
